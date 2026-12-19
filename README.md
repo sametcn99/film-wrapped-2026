@@ -4,7 +4,7 @@ A personal, bilingual year in cinema for @sametc001. The 16 scenes include a cov
 
 ## Create your own
 
-Choose **Create your own** in the footer, copy the prompt and paste it into a coding agent that can read GitHub. The [Film Wrapped skill](skills/film-wrapped/SKILL.md) asks for the year and your Letterboxd export or another viewing history. It guides the agent through checking the data, writing your story, building a bilingual interactive recap and testing an offline version. The footer only copies text. The app never receives your diary.
+Choose **Create your own** in the footer, copy the prompt and paste it into a coding agent that can read GitHub. The [Film Wrapped skill](skills/film-wrapped/SKILL.md) asks for the year and your Letterboxd export or another viewing history. The agent designs a new experience from your diary without using this site as a template. The recap defaults to English. If the agent already knows you have another native language, it includes that language alongside English. You can also request specific languages. The footer only copies text. The app never receives your diary.
 
 You can also open [the skill directory](skills/film-wrapped/) in a local checkout. The optional diary helper uses Python 3.10+ and the standard library. Keep your input file and any generated staging file outside this repository.
 
