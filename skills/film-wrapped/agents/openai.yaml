@@ -1,0 +1,4 @@
+interface:
+  display_name: "Film Wrapped"
+  short_description: "Build a personal film recap from a viewing diary"
+  default_prompt: "Use $film-wrapped to turn my Letterboxd or other viewing history into a personal, interactive film recap."
